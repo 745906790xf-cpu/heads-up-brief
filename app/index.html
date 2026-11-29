@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HeadsUp Brief — 会前简报 for Even G2</title>
+  </head>
+  <body>
+    <header>
+      <h1>HeadsUp Brief · 会前简报</h1>
+      <p class="sub">把会议信息贴进来，生成结构化简报，分页推送到 Even G2 眼镜（576×288 单色绿屏）。</p>
+      <div id="bridge-status" class="status">眼镜端：正在检测 Even App 桥…</div>
+    </header>
+
+    <main>
+      <section class="panel form">
+        <label>会议标题 <input id="f-title" type="text" placeholder="如：Q3 产品评审会" /></label>
+        <div class="row">
+          <label>时间 <input id="f-time" type="text" placeholder="如：今天 14:00" /></label>
+          <label>地点 <input id="f-location" type="text" placeholder="如：3F 会议室" /></label>
+        </div>
+        <label>议程（每行一项）
+          <textarea id="f-agenda" rows="5" placeholder="每行一条议程"></textarea>
+        </label>
+        <label>参会人（每行一位：姓名 — 背景/关注点）
+          <textarea id="f-attendees" rows="4" placeholder="王总 — 决策人，关注投入产出比"></textarea>
+        </label>
+        <label>相关笔记（自由文本，含「确认/决定/待定/?」的行会被抽到待决事项）
+          <textarea id="f-notes" rows="3" placeholder="每行一条笔记"></textarea>
+        </label>
+        <button id="btn-generate" class="primary">生成简报并推送</button>
+      </section>
+
+      <section class="panel preview">
+        <div class="g2-frame">
+          <pre id="g2-screen">加载中…</pre>
+        </div>
+        <div class="pager">
+          <button id="btn-prev">← 上一页</button>
+          <span id="page-info">0 / 0</span>
+          <button id="btn-next">下一页 →</button>
+        </div>
+        <p class="hint">眼镜端操作：点按镜腿 = 下一页，双击 = 上一页，滑动也可翻页。键盘 ←/→ 同样可翻页预览。</p>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
