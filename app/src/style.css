@@ -1,0 +1,39 @@
+:root {
+  font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #e8f5e9;
+  background: #101410;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; }
+header h1 { margin: 0 0 6px; font-size: 22px; }
+.sub { margin: 0 0 8px; color: #a5b8a7; font-size: 14px; }
+.status { font-size: 13px; color: #7ee787; margin-bottom: 16px; }
+main { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+.panel { background: #181d18; border: 1px solid #2c352c; border-radius: 10px; padding: 16px; }
+.form { flex: 1 1 380px; display: flex; flex-direction: column; gap: 12px; }
+.form label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #c9d6ca; }
+.form .row { display: flex; gap: 12px; }
+.form .row label { flex: 1; }
+input, textarea {
+  background: #0d100d; color: #e8f5e9; border: 1px solid #374237;
+  border-radius: 6px; padding: 8px; font-size: 14px; font-family: inherit;
+}
+button {
+  background: #223022; color: #d7ecd8; border: 1px solid #3c523c;
+  border-radius: 6px; padding: 8px 14px; cursor: pointer; font-size: 14px;
+}
+button:hover { background: #2b402b; }
+button.primary { background: #1d5c2e; border-color: #2f8f4a; font-weight: 600; }
+.preview { flex: 0 0 auto; }
+/* G2 模拟屏：严格 576×288，单色绿，等宽字体 */
+.g2-frame {
+  width: 576px; height: 288px; background: #000;
+  border: 2px solid #2f8f4a; border-radius: 8px; padding: 12px;
+}
+#g2-screen {
+  margin: 0; color: #33ff66; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 19px; line-height: 1.55; white-space: pre-wrap; word-break: break-all;
+}
+.pager { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+#page-info { font-size: 13px; color: #a5b8a7; }
+.hint { font-size: 12px; color: #7d8f7f; max-width: 576px; }
